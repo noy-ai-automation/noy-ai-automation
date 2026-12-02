@@ -2,7 +2,7 @@
 
 **Technical Product & QA Manager** · EV charging · IoT · mobility
 
-20+ years across hardware, software, mobile and web. For the last eight I was at a large energy and retail group, growing from QA specialist to **QA Manager** and taking products from BRD/PRD to production. Most of that work was in **EV charging**: the driver journey in the app and at the charger, the full charging flow (Android Auto / CarPlay, payment, loyalty, idle fees), and OCPP-level troubleshooting in the field.
+20+ years across hardware, software, mobile and web. For the last eight I was at a large energy and retail group, growing from QA specialist to **QA Manager** and taking products from BRD/PRD to production. Most of that work was in **EV charging**: the driver journey in the app and at the charger, the full charging flow (Android Auto / CarPlay, payment, loyalty, idle fees), and OCPP-level troubleshooting in the field. Beyond EV charging I worked on **digital wallet**, **in-app fueling and payment**, and a **customer loyalty program** with points, redemptions and many partner integrations.
 
 **Highlights:** led QA teams of up to 15 (onshore and offshore) · set up the integration test lab · built Copilot skills that cut QA time by 30-40% (two Certificates of Excellence)
 
@@ -47,7 +47,7 @@ Also: **[ai-automation-portfolio](https://github.com/noy-ai-automation/ai-automa
 
 ## בעברית
 
-**מנהל מוצר טכני ומנהל QA.** יותר מ-20 שנות ניסיון בחומרה, תוכנה, מובייל ו-Web, מתוכן 8 שנים בקבוצה גדולה בתחום האנרגיה והקמעונאות (מ-QA ועד מנהל QA), בעיקר בתחום הטעינה לרכב חשמלי. היום אני בונה מוצרים מקצה לקצה עם Claude Code.
+**מנהל מוצר טכני ומנהל QA.** יותר מ-20 שנות ניסיון בחומרה, תוכנה, מובייל ו-Web, מתוכן 8 שנים בקבוצה גדולה בתחום האנרגיה והקמעונאות (מ-QA ועד מנהל QA), בעיקר בטעינה לרכב חשמלי, וגם בארנק דיגיטלי, תדלוק ותשלום באפליקציה ומועדון לקוחות עם נקודות, מימושים ושיתופי פעולה רבים. היום אני בונה מוצרים מקצה לקצה עם Claude Code.
 
 **פתוח לתפקידי** ניהול מוצר בטעינה לרכב חשמלי, IoT ומוביליטי, ולתפקידי הובלת QA ואיכות הנדסית במוצרי חומרה-תוכנה.
 
