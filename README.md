@@ -37,7 +37,7 @@ Also: **[ai-automation-portfolio](https://github.com/noy-ai-automation/ai-automa
 
 ## Skills
 
-**Product & quality:** `Product Management` `EV Charging` `CSMS` `OCPP` `IoT` `System Integration` `APIs` `Agile/Scrum` `Jira` `Testmo` `Postman` `SQL`
+**Product & quality:** `Product Management` `EV Charging` `CSMS` `OCPP` `Digital Payments` `Digital Wallet` `Loyalty Programs` `IoT` `System Integration` `APIs` `Agile/Scrum` `Jira` `Testmo` `Postman` `SQL`
 
 **AI & building:** `Claude Code` `Copilot` `ESP32-S3 / M5Stack` `PlatformIO` `C++` `Bluetooth LE` `Python` `FastAPI` `Flutter / Dart` `Supabase` `PostgreSQL` `Edge Functions` `Claude Agent SDK` `Whisper` `n8n` `Git`
 
