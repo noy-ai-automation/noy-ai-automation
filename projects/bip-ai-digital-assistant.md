@@ -1,4 +1,4 @@
-# 🦖 Bip: AI voice companion on a pocket device
+# 🦖 Bip AI digital assistant: a voice assistant on a pocket device
 
 [← Back to profile](../README.md)
 
