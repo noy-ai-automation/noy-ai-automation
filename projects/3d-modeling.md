@@ -2,6 +2,8 @@
 
 [← Back to profile](../README.md)
 
+<p align="center"><img src="../assets/3d-modeling-logo.png" alt="3D Modeling logo" width="220"></p>
+
 > 🔒 Source code is private.
 
 **A Windows and Android app that takes a part from an idea to a finished print, made for people who have never used CAD.**
