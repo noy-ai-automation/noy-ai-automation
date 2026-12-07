@@ -19,6 +19,7 @@ Today I build products end to end with Claude Code. The projects below are what 
 | | Project | What it is | Stack | Status |
 |---|---|---|---|---|
 | 🦖 | **[Bip: AI voice companion on a pocket device](projects/bip-ai-companion.md)** | A Hebrew-speaking personal assistant with an animated face, living on a 1.1" stick. Separate kid and parent profiles, real tools (calendar, smart home, weather, reminders), and answers that start speaking within seconds. | ESP32-S3 · Python / FastAPI · Claude agent · local speech-to-text | 🟢 In daily use |
+| 🛠️ | **[3D Modeling: design and 3D-print parts by talking](projects/3d-modeling.md)** | A Windows and Android app for people with no CAD knowledge: describe a part or show a photo, and an AI assistant builds an editable 3D model, checks it, slices it and sends it to the home printer, then follows the print and notifies the phone. | JavaScript · Flutter · WebAssembly geometry · Claude | 🟢 In daily use |
 | 🔍 | **[EV Pre-Purchase Inspection](projects/ev-inspection-stick.md)** *(working title)* | A pocket device and service that give buyers of used electric ATVs and motorbikes an objective condition report on the spot, before they pay. Details under wraps. | ESP32-S3 firmware · Python | 🟡 Pilot on real vehicles |
 | 🏍️ | **[Rider Companion for electric ATVs](projects/rider-stick.md)** *(working title)* | A device the rider carries: one-press guest mode with a speed cap, "how far can I still go" based on real riding, and spoken alerts. Details under wraps. | ESP32-S3 firmware · on-device voice | 🟡 Built & tested, field test next |
 | 📦 | **[ImportShield: import tracking & feasibility app](projects/importshield.md)** | A mobile app for personal importers. *Before* you buy: may I import this, and what will it really cost to my door? *After* you buy: where is it, is it late, and what evidence do I have? | Flutter · Supabase (Postgres, RLS, Edge Functions) · Riverpod | 🟡 Working beta on device |
@@ -54,6 +55,7 @@ Also: **[ai-automation-portfolio](https://github.com/noy-ai-automation/ai-automa
 **הפרויקטים שאני בונה:**
 
 - **ביפ:** עוזר אישי קולי בעברית על מכשיר כיס, עם פרופיל לילד ופרופיל להורה וכלים אמיתיים (יומן, בית חכם, מזג אוויר, תזכורות).
+- **3D Modeling:** אפליקציה למחשב ולטלפון לתכנון חלקים בלי ידע ב-CAD: מתארים במילים או מצלמים, העוזר בונה מודל תלת-ממד שאפשר לערוך, והאפליקציה מכינה אותו להדפסה, שולחת למדפסת בבית ומודיעה בטלפון כשההדפסה מסתיימת.
 - **סטיק בדיקה לפני קנייה:** דיאגנוסטיקה לטרקטורונים ואופנועים חשמליים, כולל דוח מצב מפורט לקונה.
 - **סטיק לרוכב:** מצב אורח שמגביל מהירות בלחיצה, התראות קוליות, וטווח נותר לפי הנסיעה ומצב הסוללה.
 - **TrailPulse:** אפליקציית ניווט שטח לרכיבה בקבוצה: מפה חיה, SOS בתוך הקבוצה, ניווט קולי ומפה תלת-ממדית.
